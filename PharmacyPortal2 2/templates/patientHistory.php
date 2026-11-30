@@ -1,0 +1,1 @@
+<?php require __DIR__.'/header.php'; ?><h1>Patient history</h1><form method="get" action="index.php?action=patientHistory"><input type="hidden" name="action" value="patientHistory"><label>Patient ID<input name="patientId" type="number" required min="1"></label><button>Submit</button></form><?php if(isset($rows))showRows($rows); ?><?php require __DIR__.'/footer.php'; ?>

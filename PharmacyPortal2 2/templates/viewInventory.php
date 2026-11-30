@@ -1,0 +1,1 @@
+<?php require __DIR__.'/header.php'; ?><h1>Medication inventory</h1><?php showRows($rows); ?><?php require __DIR__.'/footer.php'; ?>

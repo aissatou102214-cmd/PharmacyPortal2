@@ -1,0 +1,1 @@
+<?php require __DIR__.'/header.php'; ?><h1>Welcome</h1><p>Classroom prototype • Fictional data only.</p><p>Use the navigation to manage users, prescriptions, inventory and sales.</p><p>Demo patient: demo_ava (ID 1). Medication IDs: 1–3. Prescription IDs: 1–3.</p><?php require __DIR__.'/footer.php'; ?>

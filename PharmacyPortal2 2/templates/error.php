@@ -1,0 +1,1 @@
+<?php require __DIR__.'/header.php'; ?><h1>Request not completed</h1><p><?=e($message)?></p><p><a href="javascript:history.back()">Return to form</a></p><?php require __DIR__.'/footer.php'; ?>

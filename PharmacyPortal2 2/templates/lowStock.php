@@ -1,0 +1,1 @@
+<?php require __DIR__.'/header.php'; ?><h1>Low stock</h1><form method="get" action="index.php?action=lowStock"><input type="hidden" name="action" value="lowStock"><label>Maximum stock quantity<input name="threshold" type="number" required min="0"></label><button>Submit</button></form><?php if(isset($rows))showRows($rows); ?><?php require __DIR__.'/footer.php'; ?>
